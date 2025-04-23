@@ -1,6 +1,6 @@
 # Práctica Profesionalizante I
 
-## Proyecto: Registro de reclamos internos
+## Proyecto: Registro de reclamos internos [ Documento](https://docs.google.com/document/d/14_yC0XePXpybss-0OYn_sP2REqg8jYtA/edit)
 
 ### Integrantes:
 * Marchisone, Jorge - Scrum Master Git: JMarchisone [GitHub: jmarchisone](https://github.com/jmarchisone)
