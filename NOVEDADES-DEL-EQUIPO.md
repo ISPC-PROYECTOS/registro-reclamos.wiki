@@ -5,28 +5,9 @@ Gracias a la participación de todo el equipo se logró dar forma a las ideas in
 
 Se llevaron a cabo **2 reuniones de debate y 3 dailys** para repartir tareas y evacuar dudas.
 
-28/4
-La integrante Consuelo Viramonte decidió pausar sus estudios, por lo que ya no forma parte de este equipo. 
-Se suma un nuevo integrante: Lautaro Barrera que solo cursa el módulo FullStack (no cursa Prácticas Profesionalizantes). 
-Se decidió también que participe de todas las reuniones, para que pueda aportar sus ideas y participar de todas las decisiones aunque no curse Prácticas.
+# SEGUNDA ENTREGA
 
-29/04
-Reunion de refinamiento: 
-Como todavia faltan definir varias cosas, propusimos practicar individualmente, HTML /CSS/ Casos de uso y otros UML, aplicado al proyecto, para luego utilizar esos recursos en las próximas presentaciones.
-Se analizaron los posibles archivos a presentar y se divideron las partes que cada uno desarrollaría.
+Se realizaron las consignas de la evidenia 2, sumando las correcciones de la evidencia 1. 
+Se suma 1 historia de usuario relacionada a la pagina Sobre Nosotros.
 
-3/5 
-Reunión 1 planning:
-Se definió el objetivo del sprint. 
-Se evaluó la lista de miembros y dedicación. 
-Se evaluó las historias con una escala de dificultad del 1 al 5, siendo 1 la más sencilla y 5 la más compleja.
-Se definió el Done.
-Se dividieron tareas a realizar para la próxima parte de la planning el día martes 6/5.
-
-
-6/5
-Reunión 2 planning: 
-Se revisaron las Issues creadas en GitHub y se activó el kanban.
-Se analizó la creación de subissues para cada miembro, segun la división de tareas acordada en reuniones anteriores. 
-Se definió Logo del equipo, paletas de colores y tipografía para el proyecto. 
-Surgieron dudas que serán evacuadas en clases.
+Se llevaron a cabo 2 dailys para ver la evolucion de cada perticipante. 
