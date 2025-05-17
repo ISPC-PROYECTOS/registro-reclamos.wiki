@@ -5,6 +5,10 @@ Gracias a la participación de todo el equipo se logró dar forma a las ideas in
 
 Se llevaron a cabo **2 reuniones de debate y 3 dailys** para repartir tareas y evacuar dudas.
 
+La integrante Consuelo Viramonte decidió pausar sus estudios, por lo que ya no forma parte de este equipo. 
+Se suma un nuevo integrante: Lautaro Barrera que solo cursa el módulo FullStack (no cursa Prácticas Profesionalizantes).
+
+
 # SEGUNDA ENTREGA
 
 Se realizaron las consignas de la evidenia 2, sumando las correcciones de la evidencia 1. 
