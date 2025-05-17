@@ -1,0 +1,43 @@
+
+29/04
+Reunion de refinamiento: 
+Como todavia faltan definir varias cosas, propusimos practicar individualmente, HTML /CSS/ Casos de uso y otros UML, aplicado al proyecto, para luego utilizar esos recursos en las próximas presentaciones.
+Se analizaron los posibles archivos a presentar y se divideron las partes que cada uno desarrollaría.
+
+3/5 
+Reunión 1 planning:
+Se definió el objetivo del sprint. 
+Se evaluó la lista de miembros y dedicación. 
+Se evaluó las historias con una escala de dificultad del 1 al 5, siendo 1 la más sencilla y 5 la más compleja.
+Se definió el Done.
+Se dividieron tareas a realizar para la próxima parte de la planning el día martes 6/5.
+
+
+6/5
+Reunión 2 planning: 
+Se revisaron las Issues creadas en GitHub y se activó el kanban.
+Se analizó la creación de subissues para cada miembro, segun la división de tareas acordada en reuniones anteriores. 
+Se definió Logo del equipo, paletas de colores y tipografía para el proyecto. 
+Surgieron dudas que serán evacuadas en clases.
+
+Reunión: 15/5 Daily (todos presentes)
+Pendientes: 
+¿Qué falta? 
+Font family para el body 
+Cambiar nombre de métricas a dashboard agente.
+Marie tiene clonado y se aclaran dudas de github, revisa para la mañana a la noche. 
+Lauti, tiene avanzado, falta integrar en su repo local, lo último, y hacer correcciones, se reúne con Jorge. 
+Verificar las consignas para fullstack y prácticas. (Marie)
+Corregir documentación (agregar columnas de dependencias Marie y Hebe)
+plantilla product backlog puntaje, corregir(Hebe)
+Casos de uso 2 o 3 en proceso.
+
+Reunión: 05/17 daily (Lauti no pudo participar porque estaba trabajando)
+
+Lauti aviso que tenía problemas con el GitHub, pidio a jorge que subiera las correcciones.
+
+Pendientes:
+
+Font family 
+Casos de uso.
+
