@@ -21,7 +21,7 @@ Postcondiciones:
 El usuario accede exitosamente a su cuenta si las credenciales son válidas.
 Ver:
 
-![Iniciar Sesion ](https://drive.google.com/file/d/1zLxfUQPDyLKiFIQnCASxSGSGTE7-K5KS/view?usp=sharing)
+https://drive.google.com/file/d/1zLxfUQPDyLKiFIQnCASxSGSGTE7-K5KS/view?usp=sharing
 
 ### CU: Registro de nuevo usuario en el sistema.
 
@@ -44,7 +44,7 @@ Postcondiciones:
 El usuario queda registrado exitosamente si no había un registro anterior.
 
 Ver: 
-![Registrar Usuario](https://drive.google.com/file/d/1C9UAn0NuLKRRIkiJ_Z_mpbNvH98OkuXT/view?usp=sharing)
+https://drive.google.com/file/d/1C9UAn0NuLKRRIkiJ_Z_mpbNvH98OkuXT/view?usp=sharing
 
 ### CU: Carga de reclamo en el sistema
 
