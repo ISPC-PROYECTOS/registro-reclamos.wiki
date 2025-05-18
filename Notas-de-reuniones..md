@@ -1,7 +1,7 @@
 
 29/04
-Reunion de refinamiento: 
-Como todavia faltan definir varias cosas, propusimos practicar individualmente, HTML /CSS/ Casos de uso y otros UML, aplicado al proyecto, para luego utilizar esos recursos en las próximas presentaciones.
+Reunión de refinamiento: 
+Como todavía faltan definir varias cosas, propusimos practicar individualmente, HTML /CSS/ Casos de uso y otros UML, aplicado al proyecto, para luego utilizar esos recursos en las próximas presentaciones.
 Se analizaron los posibles archivos a presentar y se divideron las partes que cada uno desarrollaría.
 
 3/5 
@@ -16,7 +16,7 @@ Se dividieron tareas a realizar para la próxima parte de la planning el día ma
 6/5
 Reunión 2 planning: 
 Se revisaron las Issues creadas en GitHub y se activó el kanban.
-Se analizó la creación de subissues para cada miembro, segun la división de tareas acordada en reuniones anteriores. 
+Se analizó la creación de subissues para cada miembro, según la división de tareas acordada en reuniones anteriores. 
 Se definió Logo del equipo, paletas de colores y tipografía para el proyecto. 
 Surgieron dudas que serán evacuadas en clases.
 
