@@ -11,7 +11,7 @@ Se suma un nuevo integrante: Lautaro Barrera que solo cursa el módulo FullStack
 
 # SEGUNDA ENTREGA
 
-Se realizaron las consignas de la evidenia 2, sumando las correcciones de la evidencia 1. 
-Se suma 1 historia de usuario relacionada a la pagina Sobre Nosotros.
+Se realizaron las consignas de la evidencia 2, sumando las correcciones de la evidencia 1. 
+Se suma 1 historia de usuario relacionada a la página Sobre Nosotros.
 
-Se llevaron a cabo 2 dailys para ver la evolucion de cada perticipante. 
+Se llevaron a cabo 2 dailys para ver la evolución de cada participante. 
