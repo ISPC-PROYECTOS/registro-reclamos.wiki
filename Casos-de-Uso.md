@@ -1,5 +1,5 @@
 # Casos de Uso de GRI.
-### CU: Inicio de sesión en el sistema.
+### CU 1: Inicio de sesión en el sistema.
 
 Actores: Usuario (empleado) registrado y sistema.
 
@@ -23,7 +23,7 @@ Ver:
 
 https://drive.google.com/file/d/1zLxfUQPDyLKiFIQnCASxSGSGTE7-K5KS/view?usp=sharing
 
-### CU: Registro de nuevo usuario en el sistema.
+### CU 2: Registro de nuevo usuario en el sistema.
 
 Actor: Empleado de la empresa.
 
@@ -46,7 +46,7 @@ El usuario queda registrado exitosamente si no había un registro anterior.
 Ver: 
 https://drive.google.com/file/d/1C9UAn0NuLKRRIkiJ_Z_mpbNvH98OkuXT/view?usp=sharing
 
-### CU: Carga de reclamo en el sistema
+### CU 3: Carga de reclamo en el sistema
 
 Actor: Usuario del sistema
 
