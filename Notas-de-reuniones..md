@@ -54,7 +54,7 @@ Se realizó por la mañana la retrospectiva del primer sprint, donde se tocaron 
 
 •	**¿Qué salió bien?** La codificación fue correcta, se lograron los objetivos propuestos, la organización general resultó bien.
 
-•	**¿Qué salió mal? **Por diferentes motivos de cada integrante, algunos tiempos de entrega se extendieron, y terminamos haciendo la entrega el último día. Surgieron también algunos problemas con la herramienta GIT. Faltaron entregar algunos datos en la wiki (sistema de branching y definición del Done).
+•	**¿Qué salió mal?** Por diferentes motivos de cada integrante, algunos tiempos de entrega se extendieron, y terminamos haciendo la entrega el último día. Surgieron también algunos problemas con la herramienta GIT. Faltaron entregar algunos datos en la wiki (sistema de branching y definición del Done).
 
 •	**Oportunidades de aprendizaje.** Aprendimos a trabajar mejor en plataforma GIT, GitHub, a documentar nuestro trabajo y a estimar las diferentes tareas.
 
