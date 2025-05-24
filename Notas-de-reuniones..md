@@ -51,9 +51,13 @@ Asistentes:
 * Suarez, Mariela
 
 Se realizó por la mañana la retrospectiva del primer sprint, donde se tocaron los siguientes temas:
+
 •	**¿Qué salió bien?** La codificación fue correcta, se lograron los objetivos propuestos, la organización general resultó bien.
+
 •	**¿Qué salió mal? **Por diferentes motivos de cada integrante, algunos tiempos de entrega se extendieron, y terminamos haciendo la entrega el último día. Surgieron también algunos problemas con la herramienta GIT. Faltaron entregar algunos datos en la wiki (sistema de branching y definición del Done).
+
 •	**Oportunidades de aprendizaje.** Aprendimos a trabajar mejor en plataforma GIT, GitHub, a documentar nuestro trabajo y a estimar las diferentes tareas.
+
 •	**¿Qué deberíamos cambiar en el próximo sprint?** Ponernos una meta de tiempo que nos deje margen para solucionar problemas que puedan surgir, haciendo que la fecha de entrega de tareas sea varios días antes de la fecha de cierre de evidencia. Prestar mas atención a la documentación requerida para la entrega de evidencia.
 En conclusión coincidimos en que fue bastante bien ejecutado, y quedamos conformes con lo realizado.
 
