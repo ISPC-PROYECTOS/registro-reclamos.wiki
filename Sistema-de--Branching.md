@@ -9,9 +9,9 @@
 * Se utiliza para desarrollar nuevas características o mejoras.
 ### Las ramas actuales son: 
                                                    →Dev/LautyR2D2
-                                                   →Dev/Mariela s
+                                                   →Dev/MarielaS
                                                    →Dev/PereyraHebe
-                                                   →Dev/victoria
+                                                   →Dev/VictoriaPicco
                                                    →Dev/rama_jorge  
 
  .
