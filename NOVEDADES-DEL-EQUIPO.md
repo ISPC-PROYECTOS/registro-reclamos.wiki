@@ -15,3 +15,4 @@ Se realizaron las consignas de la evidencia 2, sumando las correcciones de la ev
 Se suma 1 historia de usuario relacionada a la página Sobre Nosotros.
 
 Se llevaron a cabo 2 dailys para ver la evolución de cada participante. 
+El integrante Lautaro Barrera no alcanzó a realizar el Portfolio
