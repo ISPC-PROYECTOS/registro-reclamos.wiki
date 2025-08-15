@@ -71,3 +71,15 @@ Se planifica agregar bootstrap al proyecto para que cada uno comience a trabajar
 Se califican tareas con sistema poker.
 Se debe revisar documentación antes de presentar incremento.
 Se deben hacer diagramas de clases y der colaborativo draw en proceso.
+
+Reunión: 02/06 Daily (todos presentes)
+Pendientes: 
+¿Qué falta? 
+Cambiar a bootstrap desde css. 
+Reacomodar estructura de carpetas.
+
+Se realizó división de tareas.
+
+Reunión: 05/06 Daily:
+Ajustes de pequeños errores.
+Faltan terminar algunos detalles para la entrega.
