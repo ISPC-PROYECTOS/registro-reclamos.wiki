@@ -1,4 +1,4 @@
-#Sprint 1
+# Sprint 1
 29/04
 Reunión de refinamiento: 
 Como todavía faltan definir varias cosas, propusimos practicar individualmente, HTML /CSS/ Casos de uso y otros UML, aplicado al proyecto, para luego utilizar esos recursos en las próximas presentaciones.
@@ -62,7 +62,7 @@ Se realizó por la mañana la retrospectiva del primer sprint, donde se tocaron 
 En conclusión coincidimos en que fue bastante bien ejecutado, y quedamos conformes con lo realizado.
 
 
-#Sprint 2
+# Sprint 2
 27/05 
 Reunión 2da planning:
 Se definió crear carpeta de portfolios en estructura de proyecto. Cada uno hace su issue hija (de cada historia) para hacer responsive su página.
