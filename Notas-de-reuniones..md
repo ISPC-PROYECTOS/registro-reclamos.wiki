@@ -1,10 +1,10 @@
-
+#Sprint 1
 29/04
 Reunión de refinamiento: 
 Como todavía faltan definir varias cosas, propusimos practicar individualmente, HTML /CSS/ Casos de uso y otros UML, aplicado al proyecto, para luego utilizar esos recursos en las próximas presentaciones.
 Se analizaron los posibles archivos a presentar y se divideron las partes que cada uno desarrollaría.
 
-3/5 
+03/05 
 Reunión 1 planning:
 Se definió el objetivo del sprint. 
 Se evaluó la lista de miembros y dedicación. 
@@ -13,14 +13,14 @@ Se definió el Done.
 Se dividieron tareas a realizar para la próxima parte de la planning el día martes 6/5.
 
 
-6/5
+06/05
 Reunión 2 planning: 
 Se revisaron las Issues creadas en GitHub y se activó el kanban.
 Se analizó la creación de subissues para cada miembro, según la división de tareas acordada en reuniones anteriores. 
 Se definió Logo del equipo, paletas de colores y tipografía para el proyecto. 
 Surgieron dudas que serán evacuadas en clases.
 
-Reunión: 15/5 Daily (todos presentes)
+Reunión: 15/05 Daily (todos presentes)
 Pendientes: 
 ¿Qué falta? 
 Font family para el body 
@@ -61,3 +61,13 @@ Se realizó por la mañana la retrospectiva del primer sprint, donde se tocaron 
 •	**¿Qué deberíamos cambiar en el próximo sprint?** Ponernos una meta de tiempo que nos deje margen para solucionar problemas que puedan surgir, haciendo que la fecha de entrega de tareas sea varios días antes de la fecha de cierre de evidencia. Prestar mas atención a la documentación requerida para la entrega de evidencia.
 En conclusión coincidimos en que fue bastante bien ejecutado, y quedamos conformes con lo realizado.
 
+
+#Sprint 2
+27/05 
+Reunión 2da planning:
+Se definió crear carpeta de portfolios en estructura de proyecto. Cada uno hace su issue hija (de cada historia) para hacer responsive su página.
+Se acordó crear nuevo milestone.
+Se planifica agregar bootstrap al proyecto para que cada uno comience a trabajar.
+Se califican tareas con sistema poker.
+Se debe revisar documentación antes de presentar incremento.
+Se deben hacer diagramas de clases y der colaborativo draw en proceso.
