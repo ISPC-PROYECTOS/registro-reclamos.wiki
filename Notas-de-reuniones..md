@@ -83,3 +83,50 @@ Se realizó división de tareas.
 Reunión: 05/06 Daily:
 Ajustes de pequeños errores.
 Faltan terminar algunos detalles para la entrega.
+
+### Retrospectiva Sprint 2 26/06/2025
+
+Asistentes:
+*Barrera, Lautaro
+* Marchisone, Jorge
+* Pereyra, Hebe
+* Picco, Victoria
+* Suarez, Mariela
+
+
+**Resumen del Sprint 2**
+
+ 
+* Con respecto al objetivo principal, de hacer responsive el sitio, se cumplio en su totalidad.
+* Se aprobaron las correcciones y pendientes del sprint anterior con respecto a la documentación.
+* Con respecto a la documentación. Hace Issues con responsables para completar la documentación y las entregas en el aula.
+* Sumar al documento del equipo, los link de los materiales de práctica y full stack.
+* Cambio scrum master ----- Victoria Picco
+
+**Lo que fue bien**:
+¡Se logró un producto de excelencia! 
+
+
+**Lo que se puede mejorar**:
+* Registrar las daylis. 
+* Usar prefijos en commit y más atómicos.
+* No hacer cosas a último momento.
+
+**Observaciones sobre obstáculos, errores o procesos ineficientes.**
+Observamos inconvenientes con la comunicación, cumplimiento de los plazos propuestos, valoración de las tareas.
+ 
+Acciones concretas: Qué va a cambiar.
+
+* Horarios fijos: Se propone confeccionar un exel para detectar los horarios semanales que coinciden todos o la mayoria de los integrantes. (Se prevee cierta flexibilidad, por si surgen cuestiones personales.)
+Quién es responsable. Vicky arma excel nuevo dps de vacaciones .
+Cuándo se revisará. En el próximo sprint.
+
+* Registrar la dayli del sprint 2 (responsable jorge )
+ Se revisara antes del próximo sprint.
+* Crear issues de tipo administratiivas en el proximo sprint, para designar plazos y responsables.
+
+
+
+
+
+
