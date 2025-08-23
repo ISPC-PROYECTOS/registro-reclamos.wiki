@@ -175,8 +175,28 @@ Jorge ya comenzó con sus issues de Codear, los demás, se comprometen entre hoy
 Se recordó el uso del Kanvas y el uso de prefijos para subir los commits. 
 Próxima daily Viernes a la noche.
 
+Daily 21/08 (por whatsapp)
+Participantes: 
+Victoria, Jorge,Lautaro, Mariela y Hebe 
+Lautaro ya avanzo subre la vista sobre nosotros, le falta subir a su rama remota. 
+Hebe, avanzo sobre el formulario de carga de reclamo y algunas valiciones, presenta inconvenientes para levartar la página, por lo que no puede ver si funciona, esta subido a su rama. 
+Mariela tiene lista vista de paneles de usuario y gestor, le falta subir a su rama. 
+Jorge tiene listo inicio sesión, header y footer, esta subido a su rama, pasa a revisión. 
+Victoria tiene listo formulario registro, ya subido a su rama, pasa a revisión.
+
 Daily 22/08 (por whatsapp)
-Tras el incoveniente de Hebe (sin interent) 
-Victoria tomo las tarea de revisar y terminar el formulario de reclamo. 
-Jorge...
+Participantes: 
+Victoria, Jorge,Lautaro, Mariela y Hebe 
+Lautaro ya subio lo suyo. pasa a revisión. 
+Hebe tuvo incovenientes con internet, por lo que no pudo avanzar. 
+Ya que esto limita la integración del ruteo Victoria se ofrece para resolver los pendientes de Hebe en el registro reclamo. 
+Mariela subió a su rama los paneles, le faltan detalles de y mejoras de estilo.
+Victoria esta realizando la revisión de la rama de Jorge.
+Jorge a la noche revisa cada rama y las integra para verificar corrección de errores. Una vez finalizado Hebe hace la segunda revisión antes de subirlo a la dev. 
+
+ 
+ 
+
+ 
+
 
