@@ -126,7 +126,57 @@ Cuándo se revisará. En el próximo sprint.
 * Crear issues de tipo administratiivas en el proximo sprint, para designar plazos y responsables.
 
 
+#Sprint 3 
+
+##Planning sprint 3  15/08 y 16/08*
+
+* Se decide utilizar la herramienta firebase studio para la realización de este sprint. 
+* Con respecto a la estructura del proyecto, se decide respetar el diseño ya creado, dejando header ya que contiene la barra de navegación, y no contiene otra información,  y footer en cada vista. 
+* La página de aterrizaje seguirá conteniendo el inicio de sesión, al ser una herramienta interna de una empresa, no necesita una presentación extra, y es más práctico tener el ingreso a primera vista.
+
+Goal: App SPA (frontend estático - angular): Páginas: HOME (LANDING PAGE), REGISTRO E INICIO DE SESIÓN,  DASHBOARD, GESTIÓN DE CONTENIDO (CRUD) y QUIENES SOMOS. Sistema de Routing integrado (navegación). Incluye formularios reactivos (con validaciones): login,  registro de usuario. CRUD (alta/modificación).
+
+Pendientes: 
+Resolver pendientes y correcciones del sprint 2 
+Ordenar documentación según lo solicitado 
+Github: issues, milestones
+Codificar: 
+Activar rama release.
+Kanban actualizado
+Home inicio sesion (formulario) y registro (formulario)
+panel de usuario → cargar reclamo (formulario)
+panel administrador → atender reclamo (formulario)
+quienes somos 
+documentar 
+
+Tareas: (todo se va a ver casi igual a como esta)
+
+1) hacer vista home (login)- jorge
+2) crear componentes header y footer- jorge
+3) crear componente formulario registro - vicky
+4) hacer vista panel de usuario - marie
+5) hacer vista panel de administrador- marie
+6) crear componente formulario carga de reclamo- hebe
+7) crear vista quienes somos - lauti 
+8) documentar - vicky y hebe
+9) resolver los pendientes del sprint anterior- hebe lo reviso el lunes.
+10) subir las entregas al aula -vicky
+
+### Dailys.
 
 
+Daily 20/08 
+Participantes: 
+Victoria, Jorge,Lautaro, Mariela y Hebe 
 
+Todos lograron iniciar el proyecto en Firebase Studio, clonar el repo. 
+Mariela comenta que le falta traer los cambios a su rama. El resto está listo.
+Jorge ya comenzó con sus issues de Codear, los demás, se comprometen entre hoy y viernes a las 19hs tener su parte ya verificada para que Jorge pueda realizar el ruteo de todas las vistas. 
+Se recordó el uso del Kanvas y el uso de prefijos para subir los commits. 
+Próxima daily Viernes a la noche.
+
+Daily 22/08 (por whatsapp)
+Tras el incoveniente de Hebe (sin interent) 
+Victoria tomo las tarea de revisar y terminar el formulario de reclamo. 
+Jorge...
 
