@@ -16,3 +16,9 @@ Se suma 1 historia de usuario relacionada a la página Sobre Nosotros.
 
 Se llevaron a cabo 2 dailys para ver la evolución de cada participante. 
 El integrante Lautaro Barrera no alcanzó a realizar el Portfolio
+
+# TERCER ENTREGA
+
+Se decide cambiar el rol de scrum master a Victoria Picco, ya que Jorge Marchisone esta cuatrimestre no tendra tanta disponibilidad horaria. 
+
+23/08 Hebe comenta que al subir a la rama dev el proyecto listo para la ultima revisión, entro a GitHub y al ver que pedia un pullreques, lo acepto, porque entendio que estaba habilitando subirlo a la rama dev. Pero en ralidad lo que hizo fue subir de la dev a la rama Main. 
