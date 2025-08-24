@@ -8,3 +8,6 @@
 * Pereyra, Hebe - Developer - [PereyraHebe](https://github.com/PereyraHebe)
 * Picco, Victoria - Scrum Master - Git: Victoria Picco [vickpicco](https://github.com/vickpicco)
 * Suárez, Mariela - Developer - [MarielarosaSZ](https://github.com/MarielarosaSZ)
+
+### Documentos:
+- [IEEE830](https://docs.google.com/document/d/14_yC0XePXpybss-0OYn_sP2REqg8jYtA/edit)
