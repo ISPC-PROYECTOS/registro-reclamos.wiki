@@ -11,3 +11,4 @@
 
 ### Documentos:
 - [IEEE830](https://docs.google.com/document/d/14_yC0XePXpybss-0OYn_sP2REqg8jYtA/edit)
+- [HISTORIAS DE USUARIO](https://docs.google.com/spreadsheets/d/16_1vgndZbj5YYs9cZK1YOcSxd-8sDyzi/edit?gid=1014978083#gid=1014978083)
