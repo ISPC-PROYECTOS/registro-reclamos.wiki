@@ -8,10 +8,10 @@
 * Se crean a partir de Dev.
 * Se utiliza para desarrollar nuevas características o mejoras.
 ### Las ramas actuales son: 
-                                                   →Dev/LautyR2D2
+                                                   →Dev/LautyAngular
                                                    →Dev/MarielaS
                                                    →Dev/PereyraHebe
-                                                   →Dev/VictoriaPicco
-                                                   →Dev/rama_jorge  
+                                                   →Dev/PiccoVictoria
+                                                   →Dev/Jorge_Angular  
 
  .
