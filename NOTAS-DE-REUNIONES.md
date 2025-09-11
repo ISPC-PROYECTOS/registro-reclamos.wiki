@@ -175,3 +175,120 @@
 - Victoria revisa rama de Jorge.  
 - Jorge integra todas las ramas y verifica errores.  
 - Hebe hace segunda revisión antes de subir a dev.
+
+
+# SPRINT 4 
+
+### Fecha de Cierre: Semana 6  (2do cuatrimestre) 08/09 al 12/09.
+
+
+**Goal**.
+ App SPA (frontend dinámico - angular): Páginas: HOME (LANDING PAGE), REGISTRO E INICIO DE SESIÓN,  DASHBOARD, GESTIÓN DE CONTENIDO (CRUD) y QUIENES SOMOS.
+- Implementación de Servicios que consumen APIs de prueba para los Get. No se aceptan datos en duro o hardcodeados (de las vistas que estamos desarrollando).
+Diseño de Base de Datos: 
+- Diseño de base de datos: Conceptual, Lógico y Físico. 
+- Entregar además el script de la base de datos. 
+
+**Pendientes:**  
+- Revisar correcciones sprint 3.
+
+###  Preplanning viernes 29/08 20hs
+Presentes: Mariela Suarez, Jorge Marchisone
+
+**Tareas propuestas:**
+- Crear Milestone Sprint 4
+- Crear ISSUES: 
+- Diagrama entidad relación.
+- Diagrama Relacional.
+- Implementar API de prueba en:  Login, Registro, Dashboard Agente, Dashboard Usuario, Quienes Somos. Elegido: json server
+- Script de base de datos.
+- Crear nuevo Release v0.2.0
+- Actualizar ReadMe con cambios en versión.
+- Ver correcciones de Sprint 3
+
+### Planning sabado 30/08 17hs
+Presentes: Victoria Picco, Mariela Suarez, Pereyra Hebe y Lautaro Barrera.
+
+TAREA PARA MARTES → REVEER BBDD PARA REUNIÓN.
+
+Las tareas de BBDD serán revisadas en una reunión grupal con todos los integrantes presentes, según horario sería martes 22hs. Luego de eso, se repartirán las issues correspondientes designando responsables. 
+
+Issues: 
+- Documentar en Wiki (ceremonias, novedades) PUNTAJE: 3 issue 48
+- Entregar en fullstack y en PP. PUNTAJE: 1 issue 50
+- Realizar CORRECCION de entregas anteriores 49
+- Crear carpeta servicio, Configurar Api y crear Json para la web y validarlo en [Jsonlint.com](http://jsonlint.com/(Prioridad → ALTA) PUNTAJE:8 issue 51
+- Vista de registro (Jorge) PUNTAJE: 8
+- Vista de inicio_sesion (Jorge) PUNTAJE: 8
+- Vista Panel Usuario (reclamos emitidos) (Marie) PUNTAJE: 8
+- Vista cargar reclamo (Hebe) PUNTAJE: 8
+- Vista Panel agente (Vicki) PUNTAJE: 8
+- Vista Sobre nosotros. (Lauti) PUNTAJE: 8
+- Subir diagrama entidad relación y documentar PUNTAJE: 1 
+- Subir diagrama relacional, diagrama físico y script PUNTAJE: 1
+- Crear rama release y actualizar en Readme. PUNTAJE: 1 Jorge 
+- Hacer realese nuevo.PUNTAJE: 5
+- Hacer el css global de las validaciones de los formularios (Prioridad → BAJA) PUNTAJE: 5 
+- Diseñar barra de navegación para cada vista (Prioridad → BAJA) PUNTAJE: 13
+
+### Refinamiento BBDD 02/09
+Jorge, Mariela, Victoria y Hebe
+Se revisan los modelos diseñados en el cuatrimestre pasado: 
+
+- Se detecta que falta en el formulario de registro, el campo ÁREA a la que pertenece el usuario que sería un, desplegable:gerencia, administración, ventas. Se cambia el campo DNI por ÁREA. 
+
+Esto quiere decir que el usuario, solo va a poder generar un reclamo de su área. 
+Esta decisión se toma en base, que es una información útil para el agente saber desde qué área se genera el reclamo, y también luego servirá para las métricas, si llegamos a hacerlas.
+
+Se agrega el atributo apellido para la entidad Usuario en el DER.
+
+Implementar la manera de que el cuadro de acciones realizadas, sólo aparece al seleccionar estado resuelto.
+
+Controlamos que las validaciones de los formularios sean consistente con las limitaciones de la BBDD.
+
+### Planning parte 3. 03/09 20hs.
+Mariela,Jorge, Victoria y Hebe
+Se elige Json-server para trabajar en todas las vistas.
+Se revisan las posibles issues, acorde al proyecto. 
+Se puntúan issues con planning poker.
+Se agregan Issues de prioridad baja, según el tiempo que se disponga, antes de la entrega, se podrán realizar. 
+
+### Daily 05/09
+Todos los integrantes comentan que no han podido hacer funcionar el json serve en el entorno FireBase Studio. 
+Hebe va a trabajar con archivos json, para tener un plan B, si no se puede solucionar.
+ 
+### Daily 06/09 (whatsapp)
+Ante la demora con la instalacion de la Api, Victoria empieza a trabajr sobre corregir detalles de la estica de la web. 
+Jorge comenta que probo ambas Apis propuestas y no tuvo exito. 
+Lautaro, comenta que estuvo enfermo y no pudo avanzar. Comenta de una posible operacion a finde mes.
+Mariela, comenta que tampoco pudo implementar. 
+Hebe, comenta que tuvo exito con los archivos Json, siguiendo la clase , sobre el archivo 👍 sobre nosotros. 
+Se propone grupalmente, cambiar de entorno, volver a trabajar en Visual Studio, ya que FireBase Studio tiene sus propias Apis. 
+Todos debemos probar si el proyecto se ejecuta correctamente en visual studio, para asi avanzar.
+
+### Daily 07/09 (whatsapp)
+Victoria, Mariela Jorge y Hebe, confirman que han podido levantar el proyecto en Visual Studio, por lo que se avanza y se estima que llegaremos correctamente con el tiempo.
+Lautaro comenta que al siguiente dia comienza. 
+
+
+### Daily 08/09
+Mariela, Hebe, Victoria 
+
+Se conversa sobre la demora en la creación de las issues, qué criterio seguir para crearlas.
+Tras la clase del dia de hoy 8/9, se comprende mejor la complejidad y la dependencia d
+
+
+### Daily 09/09
+
+Todos avanzan sobre sus tareas, Jorge y Hebe , ponen sus issues en revisic1ón. Y dan pie a Mariela y Victoria, puedan trabajar con los servicios compartidos.
+Mariela comenta que tuvo algunos incovenientes, pero cree poder resolverlo. 
+Victoria, muestra y comenta sobre los cambios sobre css que fue probando, y es aceptado por unanimidad. (Se acuerda que una vez que se finalise con lo solicitado, se aplicaran estos cambios) 
+Hebe, revisa correcciones de las evidencias anteriores, por comentario del docente.
+
+### Daily 10/09
+
+Lautaro presenta algunas dudas, y jorge se ofrece a ayudarlo. 
+Victoria ya subio sus cambios a la su rama, Hebe y Jorge los revisan. 
+Mariela continua trabajando.
+
+
