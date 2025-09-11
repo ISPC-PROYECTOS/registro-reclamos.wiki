@@ -278,7 +278,8 @@ Se conversa sobre la demora en la creación de las issues, qué criterio seguir 
 Tras la clase del dia de hoy 8/9, se comprende mejor la complejidad y la dependencia d
 
 
-### Daily 09/09
+### Daily 09/09 (whatsapp)
+Jorge, Mariela, Victoria, Lautaro, Hebe
 
 Todos avanzan sobre sus tareas, Jorge y Hebe , ponen sus issues en revisic1ón. Y dan pie a Mariela y Victoria, puedan trabajar con los servicios compartidos.
 Mariela comenta que tuvo algunos incovenientes, pero cree poder resolverlo. 
@@ -286,6 +287,7 @@ Victoria, muestra y comenta sobre los cambios sobre css que fue probando, y es a
 Hebe, revisa correcciones de las evidencias anteriores, por comentario del docente.
 
 ### Daily 10/09
+Jorge, Mariela, Victoria, Lautaro, Hebe
 
 Lautaro presenta algunas dudas, y jorge se ofrece a ayudarlo. 
 Victoria ya subio sus cambios a la su rama, Hebe y Jorge los revisan. 
