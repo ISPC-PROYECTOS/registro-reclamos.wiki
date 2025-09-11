@@ -34,3 +34,9 @@
 
 **Incidente en GitHub:**  
 - 23/08 – Hebe comenta que al subir el proyecto listo para la última revisión, al aceptar un pull request creyó que estaba habilitando subir a la rama **dev**, pero en realidad lo que hizo fue subir de la **dev** a la rama **main**.
+
+# CUARTA ENTREGA
+## Sprint 4 -
+- Se decide cambiar de entorno, volver a Visual Studio Code.
+
+- Lautaro Barrea comenta un problema de salud (calculos en los riñones), que requiere cirugia fin de mes.
