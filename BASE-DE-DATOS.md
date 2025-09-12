@@ -8,8 +8,6 @@
 
 **create table** usuario (  
   id_usuario bigint primary key generated always as identity,  
-![diagrama relacional](https://github.com/user-attachments/assets/3de24bfb-447c-4fad-be25-9982f3440011)
-
   fecha_alt_usuario timestamptz not null default now(),  
   nombre text check (char_length(nombre) <= 30),  
   apellido text check (char_length(apellido) <= 30),  
