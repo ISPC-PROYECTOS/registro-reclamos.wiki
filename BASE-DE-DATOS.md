@@ -6,7 +6,7 @@
 
 ## Script de la BBDD
 
-### create table usuario (
+**create table** usuario (
   id_usuario bigint primary key generated always as identity,
   fecha_alt_usuario timestamptz not null default now(),
   nombre text check (char_length(nombre) <= 30),
@@ -18,13 +18,13 @@
 );
 
 
-create table agente (
+**create table** agente (
   id_agente_pk bigint primary key generated always as identity,
   id_usuario bigint references usuario (id_usuario)
 );
 
 
-create table reclamo (
+**create table** reclamo (
   id_reclamo bigint primary key generated always as identity,
   id_usuario bigint references usuario (id_usuario),
   id_agente bigint references agente (id_agente_pk),
@@ -36,7 +36,7 @@ create table reclamo (
 );
 
 
-create table historial_estado_reclamo (
+**create table** historial_estado_reclamo (
   id_historia_reclamo bigint primary key generated always as identity,
   id_reclamo bigint references reclamo (id_reclamo),
   estado text check (char_length(estado) <= 10),
