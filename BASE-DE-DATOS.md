@@ -2,12 +2,14 @@
 ![DER-SistReclamos](https://github.com/user-attachments/assets/4c969a4d-e2bc-42ac-a9b3-5bb89247e443)
 
 ## Diagrama Relacional
-
+![diagrama relacional](https://github.com/user-attachments/assets/3de24bfb-447c-4fad-be25-9982f3440011)
 
 ## Script de la BBDD
 
 **create table** usuario (  
   id_usuario bigint primary key generated always as identity,  
+![diagrama relacional](https://github.com/user-attachments/assets/3de24bfb-447c-4fad-be25-9982f3440011)
+
   fecha_alt_usuario timestamptz not null default now(),  
   nombre text check (char_length(nombre) <= 30),  
   apellido text check (char_length(apellido) <= 30),  
