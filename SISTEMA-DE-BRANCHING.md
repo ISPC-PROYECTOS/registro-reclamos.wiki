@@ -22,5 +22,6 @@
                                                    →Dev/MarielaS
                                                    →Dev/PereyraHebe
                                                    →Dev/PiccoVictoria
-                                                   →Dev/Jorge_Angular
-                                                   →Release
+                                                   →Dev/Jorge_angular
+                                                   →v0.1.0-Alpha1
+                                                   →v0.2.0-Alpha2
