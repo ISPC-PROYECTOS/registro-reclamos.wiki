@@ -166,6 +166,32 @@
 - Jorge integra todas las ramas y verifica errores.  
 - Hebe hace segunda revisión antes de subir a dev.
 
+### 28/08 - Retrospectiva
+**Asistentes:** todos.
+
+**Resumen:**
+- El sprint fue desafiante, rápido y centrado en el crecimiento, logrando un buen orden y comunicación. 
+- El equipo cumplió con los objetivos y resolvió los inconvenientes en tiempo y forma, a pesar de la introducción de nuevas herramientas.
+
+**Lo que fue bien:**
+- Nos gustó trabajar con FireBase Studio y Angular como nuevas herramientas. 
+- Fue muy efectivo hacer issues para la documentación. 
+- Cumplimos con los objetivos, logrando una buena estimación y manejo del tiempo. Hubo buena colaboración y comunicación. 
+- Sirvió mucho la checklist, ordenar el documento del ABP y completar el formulario de los horarios para las dailys.
+
+**Lo que se aprendió:**
+- Conocimos a fondo Angular y FireBase Studio, descubriendo que todos podíamos trabajar en cualquier parte del proyecto. 
+- Aprendimos que al distribuir Issues más atómicas, el proyecto no sufrió demoras ante dificultades. 
+- La comunicación mejoró significativamente.
+
+**Observaciones sobre obstáculos:**
+- Echamos de menos haber acordado detalles y haber hecho pruebas de la demo juntos antes de la entrega. 
+- Faltó puntuar todas las issues.
+
+**Acciones concretas:**
+- Puntuación: Se destinarán los últimos 10 minutos de la Planning para puntuar issues.
+- Pruebas Pre-Entrega: Se agregará una reunión de 10 minutos el día propuesto para entregar, así probamos todos la demo en vivo.
+- Definición de 'Terminado': En Planning se definirá cuándo la issue está terminada, cubriendo: Funcionalidad, Estilo y Revisar el Kanban.
 ---
 # Sprint 4
 
@@ -262,3 +288,30 @@
 - Lautaro presenta algunas dudas, y Jorge se ofrece a ayudarlo.  
 - Victoria ya subió sus cambios a su rama; Hebe y Jorge los revisan.  
 - Mariela continúa trabajando.
+
+### 3/10 Retrospectiva
+
+**Asistentes:** Todos.
+
+**Resumen:**
+- El sprint estuvo marcado por un importante desafío técnico con la implementación de la API, lo que obligó al equipo a cambiar de entorno de desarrollo. A pesar de este obstáculo y de los retrasos iniciales, el equipo demostró una gran adaptabilidad y colaboración, logrando superar las dificultades y avanzar con las tareas asignadas.
+
+**Lo que fue bien:**
+- La rápida y exitosa migración a Visual Studio Code cuando el plan inicial con Firebase Studio falló.
+- La proactividad para encontrar un "plan B" (archivos JSON) para no frenar el avance del proyecto.
+- La buena colaboración y apoyo mutuo entre los miembros del equipo, como la ayuda ofrecida entre compañeros y la revisión de tareas.
+- El equipo logró ponerse al día a pesar de los días perdidos por el problema técnico.
+
+**Lo que se aprendió:**
+- La importancia de verificar la compatibilidad de las herramientas con el entorno de desarrollo (JSON server con Firebase Studio) antes de comenzar la implementación.
+- Que el equipo tiene la capacidad de adaptarse y encontrar soluciones efectivas ante problemas técnicos inesperados.
+- Se obtuvo una mejor comprensión sobre la complejidad y el criterio para la creación de las issues.
+
+**Observaciones sobre obstáculos:**
+- La API elegida (JSON server) no era compatible con el entorno de Firebase Studio, lo que provocó un retraso de varios días para todo el equipo.
+- Hubo una demora inicial y confusión sobre el proceso de creación de las issues.
+
+**Acciones concretas:**
+- *Verificación de entorno:* Antes de comenzar una nueva implementación, realizar una pequeña prueba de concepto para asegurar la compatibilidad de las herramientas y el entorno.
+- *Claridad en issues:* Dedicar un segmento específico de la reunión de Planning para discutir y aclarar los criterios de creación y detalle de las issues, evitando así confusiones futuras.
+- *Plan de contingencia:* Mantener una mentalidad proactiva para identificar soluciones alternativas ("plan B") cuando se enfrenten posibles bloqueos técnicos.
