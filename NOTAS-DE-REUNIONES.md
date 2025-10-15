@@ -276,7 +276,6 @@
 - Se conversa sobre la demora en la creación de las issues y el criterio a seguir para crearlas.  
 - Tras la clase del día 08/09, se comprende mejor la complejidad del tema.
 
-
 ### 09/09 - Daily (WhatsApp)
 - Todos avanzan sobre sus tareas.  
 - Jorge y Hebe ponen sus issues en revisión, permitiendo que Mariela y Victoria trabajen con los servicios compartidos.  
@@ -289,7 +288,7 @@
 - Victoria ya subió sus cambios a su rama; Hebe y Jorge los revisan.  
 - Mariela continúa trabajando.
 
-### 3/10 Retrospectiva
+### 3/10 - Retrospectiva
 
 **Asistentes:** Todos.
 
@@ -315,3 +314,85 @@
 - *Verificación de entorno:* Antes de comenzar una nueva implementación, realizar una pequeña prueba de concepto para asegurar la compatibilidad de las herramientas y el entorno.
 - *Claridad en issues:* Dedicar un segmento específico de la reunión de Planning para discutir y aclarar los criterios de creación y detalle de las issues, evitando así confusiones futuras.
 - *Plan de contingencia:* Mantener una mentalidad proactiva para identificar soluciones alternativas ("plan B") cuando se enfrenten posibles bloqueos técnicos.
+
+---
+# SPRINT 5
+
+### 1/10 - Planning
+
+**Asistentes:** Todos.
+
+**Correcciones sprint 4:**
+- Cambiar el color del cartel de reclamo enviado.
+- Corregir los 3 diagramas.
+- Arreglar en panel de usuario, el botón ‘traer reclamos’ por filtrar reclamos o quitarlo.
+- Arreglar el panel de agente, al atender reclamo, muestre el id de reclamo que atiende.
+
+**Tareas:**
+- Crear la bbdd, verificar el script (post correcciones) y cargar los datos de prueba.
+- Hacer la conexión con BBDD en el back.
+- Módulo gestión de Usuarios (back).
+- Módulo gestión de Reclamos (back).
+- Volver Quienes Somos a db json (en carpeta data) (front).
+- Arreglar los paneles.
+- Verificar documentación actualizada.
+
+**Resumen:**
+- Se conversó sobre las correcciones del sprint anterior. 
+- Se interpreta el GOAL, y se detectan las posibles tareas a desarrollar en este sprint. 
+- Como aún no se comprenden bien los conceptos de angular, se propone, que cada uno, pueda ir avanzando en el material de Django, para luego, dividirse las tareas de forma segura.
+- Los módulos elegidos serán el de autentificación de usuario y el de reclamos.
+
+**Se acuerda lo siguiente:**
+- Para comenzar a trabajar, dividiremos el equipo en Frontend y Backend. 
+- En frontend estarán trabajando: Victoria en las correcciones de los paneles y correcciones del sprint anterior. Lautaro volverá los datos de quienes somos al archivo json.
+- En backend estarán trabajando: Jorge en el módulo de autentificación, Mariela (vista y rutas) y Hebe (modelo y serializador) en el módulo de reclamos y la conexión con PostgreSQL, si bien estas tareas van a tener cierta dependencia, se decide hacerlo así, ya que en el frontend no hay mucho por codear.
+- El primer paso es crear el entorno.
+
+### 5/10 - Daily
+
+**Asistentes:** Hebe, Mariela, Victoria y Jorge (Lautaro está recién operado, salió todo bien).
+
+- Hebe comenta que el entorno ya está creado con algunas librerías pero seguramente luego se sumen más. No pudo avanzar en el módulo de reclamo, porque aun no entiende la lógica. También creó el proyecto GRI subido a dev.
+- Mariela comenta, que se siente similar y que estuvo investigando y compartiendo videos y otras páginas de ejemplo para avanzar.
+- Jorge comenta que ya creó el Milestone y sus Issues para migrar tanto el login como el registro, los cuales ya pudo avanzar en Django, y probarlo con SQLite, por ahora hizo un gran avance.
+- Vicky comenta que le parece que es mejor tocar el frontend cuando esté todo listo, mientras ella avanza en su rama, en las correcciones del sprint anterior.
+
+### 7/10 - Daily 
+
+**Asistentes:** todos.
+
+- Hebe comenta que pudo avanzar con el models y el serializador. Y que no sabe como crear la issues para que quede emparentada con las anteriores.
+- Mariela comenta que también, con lo que le paso Hebe, está avanzando con las rutas y las vistas, y le sugiere a Hebe algunas correcciones del models para que sea congruente con el front. 
+- Jorge comenta que sigue trabajando en mejorar el código eliminando unas restricciones en el registro.
+- Vicky comenta que está avanzando con la documentación del IEEE830, y se ofrece a crear la issues a Hebe. 
+- Lautaro comenta que se está recuperando y que va mirar lo que se va trabajando en cada rama para ponerse al día.
+
+### 8/10 al 11/10 - Refinamiento
+
+**Asistentes:** todos.
+
+**Resumen:**
+- Nos enteramos que la presentación no es el 19/10 sino el 15/10.
+- Jorge comenta que Ivana le dijo que no hagamos el historial de reclamos, ya que sería otro modulo mas, y que lo mantengamos sencillo, por lo que se presenta la discrepancia, en cómo vamos a registrar las acciones del agente y que cambie los estados del reclamo. Despues de mucho debatir, se acuerda, agregar provisoriamente una columna al módulo de reclamo, que guarde la acción, y que el estado se reescriba, para poder lograr el flujo del reclamo en la demo.
+- Mariela comenta que está teniendo problemas para hacer el push a su rama, que logra hacer el commit, pero Git le tira un error al querer hacerlo. 
+- Hebe le propone subirlo ella, para que se pueda avanzar. 
+
+10/10 - Daily
+
+**Asistentes:** todos.
+
+- Mariela cuenta que se siente frustrada porque no puede hacer el push, pero si pudo traerse la rama actualizada de Hebe, trabaja en crear la conexión con PostgreSQL junto con Hebe.
+- Hebe cuenta que probó con la interfaz de Django, que ya puede cargar el reclamo y cambiar el estado del reclamo.
+- Victoria cuenta que avanzó con el ABP, y recuerda que no se olviden del kanban y de las issues.
+- Jorge comenta que probó hacer la integración con front, para ver si anda, y que tuvo que mejorar el código del front porque generaba conflictos, fueron pequeños detalles.
+- Lautaro comenta que está avanzando con su tarea, y que puedo ayudar si se necesita a algún compañero.
+
+11/10 - Daily 
+
+**Asistentes:** todos.
+
+- Mariela visitó a Hebe! Juntas trabajaron en la conexión con PostgreSQL, y al probarla, surgieron errores en el serializador del reclamo, por lo que, se corrigen los archivos de models y serializers. Una vez corregidos, quedan en espera de la integración con el front, para hacer las correcciones que surjan.
+- Victoria comenta que está probando lo que subió Jorge, y hay algunas correcciones por hacer. El domingo ella va a avanzar con el front, para probar la integración.
+- Lautaro comenta que ya está subido a su rama, la vista Sobre Nosotros así la revisan.
+- Jorge comenta que para el lunes tendría corregido lo suyo y probará también la conexión con postgreSQL.
