@@ -378,7 +378,7 @@
 - Mariela comenta que está teniendo problemas para hacer el push a su rama, que logra hacer el commit, pero Git le tira un error al querer hacerlo. 
 - Hebe le propone subirlo ella, para que se pueda avanzar. 
 
-10/10 - Daily
+### 10/10 - Daily
 
 **Asistentes:** todos.
 
@@ -388,7 +388,7 @@
 - Jorge comenta que probó hacer la integración con front, para ver si anda, y que tuvo que mejorar el código del front porque generaba conflictos, fueron pequeños detalles.
 - Lautaro comenta que está avanzando con su tarea, y que puedo ayudar si se necesita a algún compañero.
 
-11/10 - Daily 
+### 11/10 - Daily 
 
 **Asistentes:** todos.
 
