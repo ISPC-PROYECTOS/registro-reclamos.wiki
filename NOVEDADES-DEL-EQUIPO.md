@@ -38,3 +38,10 @@
 # CUARTA ENTREGA
 - Se decide cambiar de entorno y volver a Visual Studio Code, debido a la incompatibilidad de Firebase Studio con JSON Server.
 - Lautaro Barrera comenta que tiene un problema de salud (cálculos renales) que requerirá una cirugía a fin de mes.
+
+---
+
+# QUINTA ENTREGA
+- Mariela tuvo inconvenientes para realizar el push, a lo cual trabajó conjuntamente con Hebe (Ver dailys 10/10 y 11/10).
+- Se decidió agregar provisoriamente la columna 'acción' en los paneles para que el flujo de trabajo elegido tenga lógica (Ver refinamiento).
+
