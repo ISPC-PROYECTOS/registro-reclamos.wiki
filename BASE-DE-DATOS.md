@@ -74,7 +74,7 @@ El flujo de trabajo comienza cuando un **Usuario** genera un **Reclamo**, que es
 ---
 
 ## Diagrama de Entidad Relación
-![DER-SistReclamos (2)](https://github.com/user-attachments/assets/2df6e778-965b-4810-9ad0-a7f79e86aac9)
+![Relacional](https://github.com/user-attachments/assets/c9ad65d2-4b7e-4b18-a222-27bb9bd052f2)
 
 ## Modelo Relacional
 ![Relacional](https://github.com/user-attachments/assets/291e6a01-55e2-4285-86a2-8ef217ab4af4)
