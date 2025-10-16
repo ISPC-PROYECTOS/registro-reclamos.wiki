@@ -396,3 +396,13 @@
 - Victoria comenta que está probando lo que subió Jorge, y hay algunas correcciones por hacer. El domingo ella va a avanzar con el front, para probar la integración.
 - Lautaro comenta que ya está subido a su rama, la vista Sobre Nosotros así la revisan.
 - Jorge comenta que para el lunes tendría corregido lo suyo y probará también la conexión con postgreSQL.
+
+### 13/10 - Daily 
+
+**Asistentes:** todos (WhatsApp).
+- Vicky comenta que ya subió a su rama, el frontend actualizado, con las rutas a backend y las correcciones del sprint anterior. Le comenta a Jorge que al ingresar, el sistema no está validando los usuarios inexistentes
+- Hebe comenta que probó todo el flujo, realizo las correcciones pertinentes, y todo funciona, 
+queda pendiente, la validación del login. 
+- Lauty recuerda que necesita que revisen su rama.
+- Jorge y Mariela comentan, que lo probaran a la noche, y harán las correcciones de cada módulo si fuera necesario.
+- Todos estamos muy felices de que funcione, aunque tenga correcciones. Se logró en tiempo record.
